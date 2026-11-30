@@ -1,5 +1,7 @@
 # HTML 可视化编辑器 · html-block-editor
 
+> 这个工具是 **[单文件工具集](https://github.com/lryxFantasy/single-file-tools)** 的一员 —— 四个零依赖、离线可用的单文件 Web 工具，可从这里一次看全：<https://lryxfantasy.github.io/single-file-tools/>
+
 一个单文件的 HTML 可视化编辑器。打开一份 HTML，在右侧面板点选元素、改属性、增删表格行列，然后导出——全程不需要服务器、不需要构建、不需要联网。
 
 ![screenshot](docs/screenshot.png)
