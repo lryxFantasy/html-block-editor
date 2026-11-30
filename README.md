@@ -4,6 +4,8 @@
 
 ![screenshot](docs/screenshot.png)
 
+> **在线体验**：[https://lryxfantasy.github.io/html-block-editor/](https://lryxfantasy.github.io/html-block-editor/)
+
 ## 它解决什么问题
 
 改一份已经生成好的 HTML 报表或长文档，最常见的需求是「把这张表格加一行」「把这段字改掉」「把这张卡片的宽度调一下」。手改源码要来回切编辑器与浏览器，改完还得靠眼睛检查。
